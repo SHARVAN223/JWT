@@ -1,0 +1,21 @@
+<h1>Billing Invoice</h1>
+
+<h1><center style="color: aqua;">Student List </center></h1>
+<table border="1" align="center">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Email</th>
+        <th>City</th>
+    </tr>
+    {% for i in records %}
+    <tr>
+        <td align="center">{{i.id}}</td>
+        <td align="center">{{i.Name}}</td>
+        <td align="center">{{i.Age}}</td>
+        <td align="center">{{i.Email}}</td>
+        <td align="center">{{i.City}}</td>
+    </tr>
+    {% endfor %}
+</table>
